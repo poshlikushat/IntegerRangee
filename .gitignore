@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.bin
+*.out
+*.gch
+*.pch
+
+# CLion specific
+.idea/
+cmake-build-debug/
+cmake-build-release/
+*.iml
+
+# Other common ignored files
+*.log
+*.swp
+*~
+*.bak
+*.swo
+.DS_Store
+Thumbs.db
